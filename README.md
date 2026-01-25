@@ -30,7 +30,7 @@ I am known for helping new web developers by giving them helpful suggestions to 
 - How do I help you? I write great articles, and you can help yourself by reading those articles.
 - You do not have to agree with everything I say. Feel free to take what is best for you and forget the rest. If one of my articles helps you, I have done my duty as a fellow web developer.
 
-## I have helped over 1500+ new web developers at Frontend Mentor
+## I have helped over 1500+ new web developers at [Frontend Mentor](https://www.frontendmentor.io/profile/vanzasetia)
 
 - **Top 10 front-end web developers** among 1,000,000+ great front-end web developers
 - **Have written more than 1700 comments**, and **90% of them** are marked as helpful by real aspiring web developers
