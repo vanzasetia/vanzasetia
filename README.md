@@ -37,9 +37,3 @@ I am known for helping new web developers by giving them helpful suggestions to 
 - **Have completed more than 30 challenges**, ranging from the easiest ones (Newbie) up to the hardest ones (Guru).
 - On average, **my solutions have 20 likes**, which means **5 times more popular** among millions of public solutions
 - Have **won** Mentor of the Week 1st Place once, Mentor of the Week 2nd Place twice, Mentor of the Month 2nd Place once, and Mentor of the Week 3rd Place once.
-
-## Do you want some helpful resources?
-
-Hop into my website! There, you will find lots of my writings to help you develop a great personal website—yes, your own home on the internet.
-
-Look, I have a personal website 👉 <https://vanzasetia.xyz>
