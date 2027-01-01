@@ -1,19 +1,13 @@
 <!-- Copyright (c) Vanza Setia -->
 <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
 
-![Go again](./images/go-again.jpg)
+![Vanza Setia. I develop accessible and responsive websites without nonsense. HTML, CSS, JavaScript, 11ty, Astro, Hugo.](./images/github-banner.png)
 
 # Hi, I am Vanza!
 
 I am known for helping new web developers by giving them helpful suggestions to learn web accessibility and develop a lot of accessible websites.
 
-"Go again" is a motto that I found when I was giving up on doing front-end web development. But I still loved writing code. So I could only go again and try again and learn again and raise again.
-
-**Now I am back!** 🔥
-
 ## I am passionate about web accessibility to build a responsive website from scratch
-
-![I love front-end web development but I don't like bugs.](./images/i-love-front-end.jpg)
 
 - HTML and CSS do not have error messages, so how do we know when we are wrong? This is where web accessibility comes in. It guides you on how to build amazing websites that are easy to use for your users.
 - I really love developing websites from scratch, and I love to fix current websites. If a website has 100 bugs, I destroy them all.
@@ -22,7 +16,7 @@ I am known for helping new web developers by giving them helpful suggestions to 
 
 ## I help new web developers understand basic web technologies to build an outstanding website
 
-![I am good at writing articles but there are not "buts."](./images/i-am-good-at-writing.jpg)
+Be my guest at 👉 <https://vanzasetia.xyz>
 
 - I love learning, and I love teaching too.
 - I help new web developers develop an awesome personal website without going through tutorial hell and experiencing the blank page syndrome.
